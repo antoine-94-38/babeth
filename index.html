@@ -4,6 +4,9 @@
 <meta name="description" content="Les peintures de Babeth Artaud : acrylique, pigments, fibres et collages, de Lyon à la Nouvelle-Calédonie.">
 <meta name="theme-color" content="#b3421a">
 <link rel="preload" href="medias/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head><body>
 <header class="hero" id="accueil"><div><nav aria-label="Navigation"><a href="galerie.html">Galerie</a><a href="#babeth">Babeth</a><a href="#matieres">Matières</a><a href="#contact">Contact</a></nav>
@@ -51,7 +54,7 @@ const bande=$('bande'),maj=()=>{$('bp').disabled=bande.scrollLeft<8;$('bs').disa
 $('bp').onclick=()=>glisse(-1);$('bs').onclick=()=>glisse(1);bande.onscroll=maj;addEventListener('resize',maj);maj();
 // FORMULAIRE : envoi par Web3Forms, protégé par hCaptcha.
 // CLE = clé d'accès publique reçue par e-mail de web3forms.com. L'adresse de réception n'apparaît jamais ici.
-const CLE='';
+const CLE='64346ba2-c381-4122-815d-809406338ce2';
 const CAPTCHA='50b2fe65-b00b-4b9e-ad62-3ba471098be2'; // clé hCaptcha commune fournie par Web3Forms
 const form=$('form'),dire=x=>$('etat').textContent=x;
 let defi=null;
