@@ -1,0 +1,50 @@
+@font-face{font-family:Londrina;src:url(medias/londrina-solid-900.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Londrina;src:url(medias/londrina-solid-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Albert;src:url(medias/albert-sans-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
+/* couleurs prises dans les toiles : terre de Lifou, bleu nuit, vert d'eau, jaune */
+:root{color-scheme:light;--terre:#b3421a;--nuit:#15275e;--eau:#a5dcd2;--jaune:#f6b32c;--encre:#1b1a2b;--g:clamp(18px,5vw,84px)}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:17px/1.6 Albert,system-ui,sans-serif;color:var(--encre);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+h1,h2,h3{font-family:Londrina,Impact,sans-serif;font-weight:900;line-height:.95;text-wrap:balance}h2{font-size:clamp(42px,5.4vw,84px)}
+:focus-visible{outline:3px solid var(--nuit);outline-offset:3px}
+section{padding:clamp(52px,7.5vw,120px) var(--g)}section>p,.intro{max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;font-weight:600}nav a{text-decoration:none;padding:12px 0;min-height:46px}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.hero{background:var(--terre);color:#fff;min-height:min(100vh,980px);min-height:min(100svh,980px);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:0 clamp(24px,4vw,70px);padding-left:var(--g)}
+.hero :focus-visible,.nuit :focus-visible,footer :focus-visible{outline-color:var(--jaune)}
+.hero>div{display:flex;flex-direction:column;justify-content:space-between;padding:22px 0 clamp(28px,4vw,56px);gap:40px}
+.hero h1{font-size:clamp(88px,15.5vw,250px);line-height:.8;margin-left:-.03em}.hero p{font-size:clamp(19px,1.7vw,25px);line-height:1.4;max-width:27em;margin-top:1.3em}
+.hero figure{position:relative}.hero img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;clip-path:polygon(3.5% 0,100% 0,100% 100%,0 100%,1.8% 62%)}
+.lien{display:inline-flex;align-items:center;min-height:54px;padding:10px 28px;background:var(--nuit);color:#fff;font-weight:600;text-decoration:none;margin-top:30px}.lien:hover{background:var(--jaune);color:var(--encre)}
+.haut{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 28px;margin-bottom:clamp(24px,3vw,44px)}
+.bande{display:flex;gap:clamp(14px,1.8vw,28px);overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--g);scrollbar-width:none;margin:0 calc(var(--g)*-1);padding:4px var(--g)}.bande::-webkit-scrollbar{display:none}
+.bande figure{flex:none;scroll-snap-align:start;width:min-content}.bande img{height:clamp(270px,30vw,450px);width:auto;max-width:none}
+.fleches{display:flex;gap:8px}.fleches button{width:50px;height:50px;background:var(--nuit);color:#fff;font-size:22px;line-height:1}.fleches button:hover{background:var(--terre)}.fleches button:disabled{opacity:.25;cursor:default;background:var(--nuit)}
+figure button{padding:0;display:block;width:100%;cursor:zoom-in}figcaption{padding-top:10px;font-size:15px;line-height:1.4}figcaption b{display:block;font-weight:650;font-size:16px}figcaption span{display:block;color:#5a586b}
+.nuit{background:var(--nuit);color:#fff}
+/* Babeth : fenêtre bleue peinte sur la terre rouge, comme dans « Drohnu » */
+.fenetre{background:var(--terre);padding:clamp(30px,5vw,84px) var(--g)}
+.fenetre>div{background:var(--nuit);color:#fff;clip-path:polygon(.6% 1.6%,38% .3%,99.2% 0,100% 47%,99% 99%,55% 100%,0 98.4%,.9% 50%);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
+.fenetre img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;min-height:100%}.fenetre .t{padding:clamp(34px,5vw,84px) clamp(24px,4.5vw,76px)}.fenetre p{margin-top:1.1em;max-width:58ch}
+blockquote{font:400 clamp(29px,3.1vw,46px)/1.12 Londrina,Impact,sans-serif;color:var(--jaune);margin-top:.9em;text-wrap:pretty}
+.quatre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(28px,4vw,56px)}.quatre img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.expo{background:var(--eau);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end}
+.expo h2{margin-bottom:.35em}.expo .vues{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,1.2vw,18px)}.vues img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.vues>div{position:relative}.vues>img{position:static;height:auto;grid-row:span 2}
+#contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)}#contact h2+p{margin-top:18px;max-width:34ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;position:relative}label{display:grid;gap:6px;font-weight:600}.l:where(label,div){grid-column:1/-1}
+input,textarea,select{font:16px/1.4 Albert,system-ui,sans-serif;color:var(--encre);background:#fff;border:0;border-radius:0;padding:13px 14px;width:100%;min-height:50px}textarea{resize:vertical}
+.piege{position:absolute;left:-9999px}#captcha{min-height:78px}form button{background:var(--jaune);color:var(--encre);font-weight:600;min-height:54px;padding:0 30px;justify-self:start}form button:hover{background:#fff}form button:disabled{opacity:.6;cursor:default}#etat{grid-column:1/-1;font-weight:600}#etat:empty{display:none}
+footer{background:var(--encre);color:#fff;padding:30px var(--g);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;font-size:15px}footer a{padding:8px 0}
+/* galerie */
+.archives{padding-block:clamp(44px,6vw,90px)}.archives h2{font-size:clamp(60px,9vw,140px)}.archives p{margin-top:.8em;font-size:clamp(18px,1.6vw,22px)}
+.tete{background:var(--terre);color:#fff;padding:22px var(--g) clamp(30px,4vw,60px)}.tete h1{font-size:clamp(72px,11vw,176px);line-height:.82;margin:clamp(34px,5vw,76px) 0 .2em}.tete :focus-visible{outline-color:var(--jaune)}
+.mur{padding-top:clamp(40px,5vw,80px)}.mur h2{margin-bottom:.3em}.mur .intro{margin-bottom:clamp(26px,3vw,46px)}.row{display:flex;gap:clamp(14px,1.8vw,28px);margin-bottom:clamp(24px,2.8vw,44px);align-items:start}.row img{width:100%}
+#lifou{background:var(--eau)}#lifou figcaption span{color:#34485a}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12111d;color:#fff}
+.film{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.film::-webkit-scrollbar{display:none}.film figure{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:64px 16px 74px}
+.film img{width:auto;height:auto;max-height:calc(100% - 66px);object-fit:contain}.film figcaption{text-align:center}.film figcaption span{color:#c9c7d8}
+dialog>button{position:absolute;min-height:48px;padding:0 18px;background:#12111d;font-weight:600}dialog>button:hover{background:var(--terre)}#av{left:8px;bottom:12px}#ap{right:8px;bottom:12px}#x{right:8px;top:8px}dialog :focus-visible{outline-color:var(--jaune)}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);padding-left:0;min-height:0}.hero>div{padding:8px var(--g) 30px;gap:26px}.hero h1{font-size:29vw}.hero figure{height:104vw}.hero img{clip-path:polygon(0 2.5%,58% 0,100% 2%,100% 100%,0 100%)}
+nav{gap:0 20px}.fenetre{padding-inline:12px}.fenetre>div,.expo,#contact,form{grid-template-columns:minmax(0,1fr)}.fenetre img{max-height:112vw}.quatre{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mur .rangs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:26px 14px;align-items:end}.row{display:contents}.row .l{grid-column:1/-1}#avant .row .l{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
